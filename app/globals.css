@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #4f46e5;
+  --primary-foreground: #fafafa;
+
+  --secondary: #00a6e0;
+  --secondary-foreground: #fafafa;
+
+  --accent: #00a6e0;
+  --accent-foreground: #fafafa;
+
+  --background: #13121b;
+  --foreground: #fafafa;
+
+  --muted: #1b1b24;
+  --muted-foreground: #c9c8d3;
+
+  --border: #35343e;
+  --ring: #4f46e5;
+
+  --destructive: #ef4444;
+
+  --card: #1f1f28;
+  --card-foreground: #fafafa;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+::selection {
+  background: rgba(79, 70, 229, 0.35);
+}
+
+a {
+  color: inherit;
+}
+
+/* Premium “no-line” feel: avoid hard borders; rely on tonal surfaces */
+.surface-0 {
+  background: var(--background);
+}
+.surface-1 {
+  background: var(--muted);
+}
+.surface-2 {
+  background: var(--card);
+}
+
+/* Glass helper */
+.glass {
+  background: rgba(31, 31, 40, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
